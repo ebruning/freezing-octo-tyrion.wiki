@@ -1,18 +1,23 @@
 ###Labs
-1. Create camera
-  * basic camera
-  * saves image to disk
-1. Don't use camera
-  * load image from file
-  * use with simulator
-2. Add Image Review
-  * preview the image
-3. Image clean up
-  * basic settings
-  * image perfection profile
-4. User experience
-  * change color and text
-  * remove target
-5. RTTI
-  * send image to RTTI
-  * parse RTTI
+- [ ] Lab 1 - Create project
+  - [ ] iOS
+  - [ ] Android
+- [ ] Lab 2 - License the SDK
+  - [ ] iOS
+  - [ ] Android
+- [ ] Add camera
+  - [ ] iOS
+  - [ ] Android
+  * Need to have code for loading image from photo roll for using the simulator
+- [ ] Lab 3 - Basic image cleanup
+  - [ ] iOS
+  - [ ] Android
+- [ ] Lab 4 - Submit document to RTTI
+  - [ ] iOS
+  - [ ] Android
+- [ ] Lab 5 - Advanced image cleanup
+  - [ ] iOS
+  - [ ] Android
+- [ ] Lab 6 - User experience
+  - [ ] iOS
+  - [ ] Android
